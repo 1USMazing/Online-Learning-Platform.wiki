@@ -1,6 +1,6 @@
 Cerințele specifice procesului de dezvoltare software:
 
-* User stories:
+* User stories: https://github.com/1USMazing/Online-Learning-Platform/wiki/User-Stories
 * Backlog Creation:
 * UML: 
 * Source Control: https://github.com/1USMazing/Online-Learning-Platform

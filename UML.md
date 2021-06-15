@@ -1,1 +1,1 @@
-Poza
+![Diagrama Conceptuala - Page 1](https://user-images.githubusercontent.com/41818340/122096510-52950680-ce17-11eb-9b16-f3d2f2c4ff85.png)

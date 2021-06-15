@@ -2,7 +2,7 @@ Cerințele specifice procesului de dezvoltare software:
 
 * User stories: https://github.com/1USMazing/Online-Learning-Platform/wiki/User-Stories
 * Backlog Creation:
-* UML: 
+* UML: [Poza](https://github.com/1USMazing/Online-Learning-Platform/wiki/UML) 
 * Source Control: https://github.com/1USMazing/Online-Learning-Platform
 * Folosirea unui Build Tool: [Microsoft Visual Studio 2017](https://visualstudio.microsoft.com/vs/older-downloads/)
 * Refactoring, Code Standards:
